@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #ecfdf3;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Calculadora {
+    background-color: #ecfdf3;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: inset 5px 5px 12px #ffffff,
+                5px 5px 12px rgba(0,0,0,.16);
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+    padding-top: 25px;
+}
+
+input {
+    grid-column: span 4;
+    height: 70px;
+    background-color: #ecfdf3;
+    box-shadow: inset -5px -5px 12px #ffffff,
+                inset  5px 5px 12px rgba(0,0,0,.16);
+    border: none;
+    border-radius: 15px;
+    color: rgba(70, 70, 70);
+    font-size: 40px;
+    text-align: right;
+    padding: 15px;
+}
+
+button {
+    height: 50px;
+    width: 50px;
+    background-color: #ecfdf3;
+    box-shadow: -5px -5px 12px #ffffff,
+                 5px 5px 12px rgba(0,0,0,.16);
+    border: none;
+    border-radius: 50%;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:active {
+    box-shadow: inset -5px -5px 12px #ffffff,
+                inset 5px 5px 12px rgba(0,0,0,.16);
+}
+
+.equal {
+    grid-column: span 2;
+    border-radius: 25px;
+    width: auto;
+    background-color: #ffc1cc;
+}
+
+.func, .op {
+    background-color: #ffc1cc;
+    box-shadow: -5px -5px 12px #ffffff,
+                 5px 5px 12px rgba(0,0,0,.16);
+    border: none;
+    border-radius: 50%;
+}
+
+.func:active, .op:active {
+    box-shadow: inset -5px -5px 12px #ffffff,
+                inset 5px 5px 12px rgba(0,0,0,.16);
+}
